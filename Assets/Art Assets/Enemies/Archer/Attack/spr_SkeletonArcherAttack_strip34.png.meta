@@ -1,0 +1,1014 @@
+fileFormatVersion: 2
+guid: 0b77740c37f2e504bb884a94486a8a6e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7419721153297792820
+    second: spr_SkeletonArcherAttack_strip34_0
+  - first:
+      213: -5175950206762259350
+    second: spr_SkeletonArcherAttack_strip34_1
+  - first:
+      213: -6354186325330672439
+    second: spr_SkeletonArcherAttack_strip34_2
+  - first:
+      213: 8920583173688104404
+    second: spr_SkeletonArcherAttack_strip34_3
+  - first:
+      213: 633800718463464852
+    second: spr_SkeletonArcherAttack_strip34_4
+  - first:
+      213: -1090634863708155074
+    second: spr_SkeletonArcherAttack_strip34_5
+  - first:
+      213: -7055516086256702779
+    second: spr_SkeletonArcherAttack_strip34_6
+  - first:
+      213: 7126761225806396963
+    second: spr_SkeletonArcherAttack_strip34_7
+  - first:
+      213: 6285644980454874846
+    second: spr_SkeletonArcherAttack_strip34_8
+  - first:
+      213: 8800790649131041099
+    second: spr_SkeletonArcherAttack_strip34_9
+  - first:
+      213: 6024552145305070227
+    second: spr_SkeletonArcherAttack_strip34_10
+  - first:
+      213: -7447904025646411404
+    second: spr_SkeletonArcherAttack_strip34_11
+  - first:
+      213: -466047310840411399
+    second: spr_SkeletonArcherAttack_strip34_12
+  - first:
+      213: 7800643778989838901
+    second: spr_SkeletonArcherAttack_strip34_13
+  - first:
+      213: 2765778967188049254
+    second: spr_SkeletonArcherAttack_strip34_14
+  - first:
+      213: -8051033791377011610
+    second: spr_SkeletonArcherAttack_strip34_15
+  - first:
+      213: 5616832947018005558
+    second: spr_SkeletonArcherAttack_strip34_16
+  - first:
+      213: -3947295054553468558
+    second: spr_SkeletonArcherAttack_strip34_17
+  - first:
+      213: -2538748856950416136
+    second: spr_SkeletonArcherAttack_strip34_18
+  - first:
+      213: 6977904328403267673
+    second: spr_SkeletonArcherAttack_strip34_19
+  - first:
+      213: -4610846136630163936
+    second: spr_SkeletonArcherAttack_strip34_20
+  - first:
+      213: 1318833935480544362
+    second: spr_SkeletonArcherAttack_strip34_21
+  - first:
+      213: 7671657636818026759
+    second: spr_SkeletonArcherAttack_strip34_22
+  - first:
+      213: -7251760804323369649
+    second: spr_SkeletonArcherAttack_strip34_23
+  - first:
+      213: -7177771465677770591
+    second: spr_SkeletonArcherAttack_strip34_24
+  - first:
+      213: -3431077463581886991
+    second: spr_SkeletonArcherAttack_strip34_25
+  - first:
+      213: -7820909438648580492
+    second: spr_SkeletonArcherAttack_strip34_26
+  - first:
+      213: 1704753778333787284
+    second: spr_SkeletonArcherAttack_strip34_27
+  - first:
+      213: -2371583148765859384
+    second: spr_SkeletonArcherAttack_strip34_28
+  - first:
+      213: 945835462338915221
+    second: spr_SkeletonArcherAttack_strip34_29
+  - first:
+      213: 2775856549867917375
+    second: spr_SkeletonArcherAttack_strip34_30
+  - first:
+      213: -8320409289934652516
+    second: spr_SkeletonArcherAttack_strip34_31
+  - first:
+      213: 6590289447262140287
+    second: spr_SkeletonArcherAttack_strip34_32
+  - first:
+      213: -1754102402584535413
+    second: spr_SkeletonArcherAttack_strip34_33
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 24
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_0
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 32
+        width: 26
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f34cad31528f660800000000000000
+      internalID: 7419721153297792820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_1
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 32
+        width: 26
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c63d6d5b45b28b0800000000000000
+      internalID: -5175950206762259350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_2
+      rect:
+        serializedVersion: 2
+        x: 228
+        y: 32
+        width: 27
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c4450af33561d7a0800000000000000
+      internalID: -6354186325330672439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_3
+      rect:
+        serializedVersion: 2
+        x: 323
+        y: 32
+        width: 27
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d5910912274ccb70800000000000000
+      internalID: 8920583173688104404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_4
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 32
+        width: 27
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 495f66a3566bbc800800000000000000
+      internalID: 633800718463464852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_5
+      rect:
+        serializedVersion: 2
+        x: 513
+        y: 32
+        width: 27
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e33d401be594dd0f0800000000000000
+      internalID: -1090634863708155074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_6
+      rect:
+        serializedVersion: 2
+        x: 609
+        y: 32
+        width: 27
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ca6d935085c51e90800000000000000
+      internalID: -7055516086256702779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_7
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 32
+        width: 27
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32eb73f539757e260800000000000000
+      internalID: 7126761225806396963
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_8
+      rect:
+        serializedVersion: 2
+        x: 801
+        y: 32
+        width: 27
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ededa349ec81b3750800000000000000
+      internalID: 6285644980454874846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_9
+      rect:
+        serializedVersion: 2
+        x: 897
+        y: 32
+        width: 27
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4109008770b22a70800000000000000
+      internalID: 8800790649131041099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_10
+      rect:
+        serializedVersion: 2
+        x: 993
+        y: 32
+        width: 27
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39ae9b7b1428b9350800000000000000
+      internalID: 6024552145305070227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_11
+      rect:
+        serializedVersion: 2
+        x: 1089
+        y: 32
+        width: 27
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 471d426dfbab3a890800000000000000
+      internalID: -7447904025646411404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_12
+      rect:
+        serializedVersion: 2
+        x: 1185
+        y: 32
+        width: 27
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fac4d4a0744889f0800000000000000
+      internalID: -466047310840411399
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_13
+      rect:
+        serializedVersion: 2
+        x: 1281
+        y: 32
+        width: 27
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 532dc0aff24714c60800000000000000
+      internalID: 7800643778989838901
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_14
+      rect:
+        serializedVersion: 2
+        x: 1377
+        y: 32
+        width: 27
+        height: 37
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66d8d722155026620800000000000000
+      internalID: 2765778967188049254
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_15
+      rect:
+        serializedVersion: 2
+        x: 1472
+        y: 32
+        width: 28
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66c8e464c6bf44090800000000000000
+      internalID: -8051033791377011610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_16
+      rect:
+        serializedVersion: 2
+        x: 1571
+        y: 32
+        width: 25
+        height: 41
+      alignment: 9
+      pivot: {x: 0.43618652, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63cf7b95ecff2fd40800000000000000
+      internalID: 5616832947018005558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_17
+      rect:
+        serializedVersion: 2
+        x: 1668
+        y: 32
+        width: 31
+        height: 37
+      alignment: 9
+      pivot: {x: 0.33, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2713fa1cf046839c0800000000000000
+      internalID: -3947295054553468558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_18
+      rect:
+        serializedVersion: 2
+        x: 1766
+        y: 32
+        width: 36
+        height: 37
+      alignment: 9
+      pivot: {x: 0.2393155, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fc9a8f8d5d84ccd0800000000000000
+      internalID: -2538748856950416136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_19
+      rect:
+        serializedVersion: 2
+        x: 1862
+        y: 32
+        width: 41
+        height: 37
+      alignment: 9
+      pivot: {x: 0.24, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9503323240f76d060800000000000000
+      internalID: 6977904328403267673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_20
+      rect:
+        serializedVersion: 2
+        x: 1958
+        y: 32
+        width: 41
+        height: 37
+      alignment: 9
+      pivot: {x: 0.24, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0264d283edbf200c0800000000000000
+      internalID: -4610846136630163936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_21
+      rect:
+        serializedVersion: 2
+        x: 2054
+        y: 32
+        width: 41
+        height: 37
+      alignment: 9
+      pivot: {x: 0.24, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6c5c021a707d4210800000000000000
+      internalID: 1318833935480544362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_22
+      rect:
+        serializedVersion: 2
+        x: 2150
+        y: 32
+        width: 40
+        height: 37
+      alignment: 9
+      pivot: {x: 0.24, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70183f879f3377a60800000000000000
+      internalID: 7671657636818026759
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_23
+      rect:
+        serializedVersion: 2
+        x: 2246
+        y: 32
+        width: 38
+        height: 38
+      alignment: 9
+      pivot: {x: 0.24, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d543e48f19c5b90800000000000000
+      internalID: -7251760804323369649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_24
+      rect:
+        serializedVersion: 2
+        x: 2339
+        y: 32
+        width: 33
+        height: 39
+      alignment: 9
+      pivot: {x: 0.35, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a07755a1ee636c90800000000000000
+      internalID: -7177771465677770591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_25
+      rect:
+        serializedVersion: 2
+        x: 2435
+        y: 32
+        width: 33
+        height: 39
+      alignment: 9
+      pivot: {x: 0.35, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f57a5ab93d5260d0800000000000000
+      internalID: -3431077463581886991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_26
+      rect:
+        serializedVersion: 2
+        x: 2531
+        y: 32
+        width: 33
+        height: 39
+      alignment: 9
+      pivot: {x: 0.35, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4760ad07d4c867390800000000000000
+      internalID: -7820909438648580492
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_27
+      rect:
+        serializedVersion: 2
+        x: 2627
+        y: 32
+        width: 33
+        height: 39
+      alignment: 9
+      pivot: {x: 0.35, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 494271b778088a710800000000000000
+      internalID: 1704753778333787284
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_28
+      rect:
+        serializedVersion: 2
+        x: 2723
+        y: 32
+        width: 33
+        height: 39
+      alignment: 9
+      pivot: {x: 0.35, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c1328ef0b1761fd0800000000000000
+      internalID: -2371583148765859384
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_29
+      rect:
+        serializedVersion: 2
+        x: 2814
+        y: 32
+        width: 34
+        height: 40
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59badac7758402d00800000000000000
+      internalID: 945835462338915221
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_30
+      rect:
+        serializedVersion: 2
+        x: 2910
+        y: 32
+        width: 32
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f30915233d2d58620800000000000000
+      internalID: 2775856549867917375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_31
+      rect:
+        serializedVersion: 2
+        x: 3005
+        y: 32
+        width: 32
+        height: 39
+      alignment: 9
+      pivot: {x: 0.55, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c9bb59f85d7f78c80800000000000000
+      internalID: -8320409289934652516
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_32
+      rect:
+        serializedVersion: 2
+        x: 3101
+        y: 32
+        width: 32
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f77b01fd559657b50800000000000000
+      internalID: 6590289447262140287
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spr_SkeletonArcherAttack_strip34_33
+      rect:
+        serializedVersion: 2
+        x: 3197
+        y: 32
+        width: 32
+        height: 39
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e1a42982d28a7e0800000000000000
+      internalID: -1754102402584535413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 25bc3600526d19d46b7b7e1fae810ed9
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spr_SkeletonArcherAttack_strip34_0: 7419721153297792820
+      spr_SkeletonArcherAttack_strip34_1: -5175950206762259350
+      spr_SkeletonArcherAttack_strip34_10: 6024552145305070227
+      spr_SkeletonArcherAttack_strip34_11: -7447904025646411404
+      spr_SkeletonArcherAttack_strip34_12: -466047310840411399
+      spr_SkeletonArcherAttack_strip34_13: 7800643778989838901
+      spr_SkeletonArcherAttack_strip34_14: 2765778967188049254
+      spr_SkeletonArcherAttack_strip34_15: -8051033791377011610
+      spr_SkeletonArcherAttack_strip34_16: 5616832947018005558
+      spr_SkeletonArcherAttack_strip34_17: -3947295054553468558
+      spr_SkeletonArcherAttack_strip34_18: -2538748856950416136
+      spr_SkeletonArcherAttack_strip34_19: 6977904328403267673
+      spr_SkeletonArcherAttack_strip34_2: -6354186325330672439
+      spr_SkeletonArcherAttack_strip34_20: -4610846136630163936
+      spr_SkeletonArcherAttack_strip34_21: 1318833935480544362
+      spr_SkeletonArcherAttack_strip34_22: 7671657636818026759
+      spr_SkeletonArcherAttack_strip34_23: -7251760804323369649
+      spr_SkeletonArcherAttack_strip34_24: -7177771465677770591
+      spr_SkeletonArcherAttack_strip34_25: -3431077463581886991
+      spr_SkeletonArcherAttack_strip34_26: -7820909438648580492
+      spr_SkeletonArcherAttack_strip34_27: 1704753778333787284
+      spr_SkeletonArcherAttack_strip34_28: -2371583148765859384
+      spr_SkeletonArcherAttack_strip34_29: 945835462338915221
+      spr_SkeletonArcherAttack_strip34_3: 8920583173688104404
+      spr_SkeletonArcherAttack_strip34_30: 2775856549867917375
+      spr_SkeletonArcherAttack_strip34_31: -8320409289934652516
+      spr_SkeletonArcherAttack_strip34_32: 6590289447262140287
+      spr_SkeletonArcherAttack_strip34_33: -1754102402584535413
+      spr_SkeletonArcherAttack_strip34_4: 633800718463464852
+      spr_SkeletonArcherAttack_strip34_5: -1090634863708155074
+      spr_SkeletonArcherAttack_strip34_6: -7055516086256702779
+      spr_SkeletonArcherAttack_strip34_7: 7126761225806396963
+      spr_SkeletonArcherAttack_strip34_8: 6285644980454874846
+      spr_SkeletonArcherAttack_strip34_9: 8800790649131041099
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

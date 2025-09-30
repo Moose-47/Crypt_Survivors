@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1427146393920257966
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2180164545541496288}
+  - component: {fileID: 773062775921857353}
+  m_Layer: 0
+  m_Name: SoundCreator
+  m_TagString: SoundCreator
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2180164545541496288
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1427146393920257966}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &773062775921857353
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1427146393920257966}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2f127e8a608f1594884d632c7d6b0fce, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  expSound: {fileID: 8188907753587277330, guid: a652fefb9e1806b4aa758748828aec05, type: 3}
+  UpgradeSelect: {fileID: 7446450045724591896, guid: b523bd0ce997d0d4bbf1acb4b70182e0, type: 3}
+  menuBlip: {fileID: 1529619728209184682, guid: 072dbfbaf77732b4ca646370d260f73a, type: 3}
+  deathSound: {fileID: 657322493299483973, guid: 5d5b78e5c1a4ad64f9a8287cbba2283d, type: 3}
+  playerHitSound: {fileID: 2342037818133474890, guid: f5f742ea36cd18f41996ebc65a19f6c9, type: 3}
+  levelUpSound: {fileID: 6890044256736817248, guid: e44b7007465f923429543bc1c11a42ea, type: 3}
+  healSound: {fileID: 1995478750175780941, guid: f382d3ae653fca940ac633f97bad7375, type: 3}
+  swordHit: {fileID: 3248401483466634356, guid: 827a8290a3306b449853bb9a914a617a, type: 3}
+  bowHit: {fileID: 1848139693243667801, guid: 911fd9d1dc9ddab428cc1cdf7bf01849, type: 3}
+  tink: {fileID: 5915787251967732762, guid: adf04fa5b630c4344b5644712d8d4f88, type: 3}
+  crisp: {fileID: 2150612916886211615, guid: 4e5b9bec56ed45345af7a30218812465, type: 3}
+  magicBlockSound: {fileID: 6943469124858499506, guid: 8e5abc24460334849809eb817c24136f, type: 3}
+  swordSwing: {fileID: 6951930090933728091, guid: 8d3f459d10da0174788017ef6ea4b633, type: 3}
+  lightningSound: {fileID: 76555684436564689, guid: 63fa69fd8aa2ce0419ca8dc74b3affa0, type: 3}
+  explosionSound: {fileID: 6386804085842898536, guid: b756306a451d1164baa10bf95e83ef44, type: 3}
+  fireSound: {fileID: 8385560774330529031, guid: 237aaeaddf9ca12448b5b1a34ad73098, type: 3}
+  iceSound: {fileID: 1703414865798458582, guid: 48e47e34a86a9ec4d93b59fc2134c393, type: 3}
+  bowSound: {fileID: 8437771948358546411, guid: 12622a7e5c7546d4d95eac0463bc1235, type: 3}
+  iceHitSound: {fileID: 5538183883224094203, guid: 10112ed05619d52439389be87eb05fd1, type: 3}
+  fireHitSound: {fileID: 7033306198487458212, guid: 8c91106bca26a8b41a5ea6dd711c2d5e, type: 3}
+  lightnHitSound: {fileID: 6003892195097384055, guid: 52312b93fc4a17d44ba22b1e3fdf4db4, type: 3}
+  magicSound: {fileID: 2756891780145156589, guid: ed0540cb7e3e9bd4a85269aff83e20d6, type: 3}
+  flailSound: {fileID: 1515709739528356107, guid: 953bd35e07325004d86a027bbf50236e, type: 3}
